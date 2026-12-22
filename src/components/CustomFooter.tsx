@@ -1,4 +1,5 @@
 'use client';
+import Link from "next/link";
 import React, { useEffect, useState } from 'react';
 import 'tailwindcss/tailwind.css';
 
@@ -31,10 +32,10 @@ const CustomFooter = () => {
         <div className="mb-6 w-full md:w-auto text-center">
           <h4 className="text-lg font-bold mb-2">Quick Links</h4>
           <div className="flex flex-col items-center space-y-1">
-            <a href="/" className="hover:underline">Home</a>
-            <a href="/pages/about" className="hover:underline">About</a>
-            <a href="/" className="hover:underline">Blogs</a>
-            <a href="/pages/contact" className="hover:underline">Contact</a>
+            <Link href="/" className="hover:underline">Home</Link>
+            <Link href="/pages/about" className="hover:underline">About</Link>
+            <Link href="/" className="hover:underline">Blogs</Link>
+            <Link href="/pages/contact" className="hover:underline">Contact</Link>
           </div>
         </div>
         <div className="w-full md:w-auto text-center">
