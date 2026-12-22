@@ -17,7 +17,7 @@ const InternshipBanner: React.FC = () => {
         <p style={paragraphStyle}>
           The Suvidha Foundation Internship Program is a unique opportunity for students and recent graduates to gain experience and contribute to the work of Suvidha Foundation. Along with undertaking tasks related to their specific skills, we encourage interns to develop a reputable professional portfolio.
         </p>
-        <button style={buttonStyle} onClick={website}>Apply Here →</button>
+        <button className="animate-bounce" style={buttonStyle} onClick={website}>Apply Here →</button>
       </div>
     </div>
   );
@@ -60,23 +60,6 @@ const buttonStyle: React.CSSProperties = {
   fontSize: '1em',
   cursor: 'pointer',
   borderRadius: '5px',
-  animation: 'bounce 1s infinite',
 };
-
-const keyframes = `
-  @keyframes bounce {
-    0%, 100% {
-      transform: translateY(-25%);
-      animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
-    }
-    50% {
-      transform: translateY(0);
-      animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
-    }
-  }
-`;
-
-const styleSheet = document.styleSheets[0];
-styleSheet.insertRule(keyframes, styleSheet.cssRules.length);
 
 export default InternshipBanner;
